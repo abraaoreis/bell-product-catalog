@@ -175,5 +175,7 @@ AI assistance was used in Cursor to scaffold the catalog, tests, search debounce
 
 > #Config
 > - update the readme.md from project and how to run
+> - create commits with rules feat fix chore test and hotfix
+> - define fe ( frontend ) and be ( backend ) to specify the development 
 
 **Purpose:** Rewrite the README so it describes the finished catalog and the commands used to run it.
